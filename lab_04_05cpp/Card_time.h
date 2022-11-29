@@ -1,6 +1,6 @@
 #pragma once
 
-struct Card_time {
+class Card_time {
 	unsigned int day;
 	unsigned int month;
 	unsigned int year;
