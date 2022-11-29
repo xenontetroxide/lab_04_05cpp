@@ -138,7 +138,6 @@
   <ItemGroup>
     <ClInclude Include="Card.h" />
     <ClInclude Include="CardList.h" />
-    <ClInclude Include="Card_time.h" />
     <ClInclude Include="Collection.h" />
     <ClInclude Include="Theme.h" />
     <ClInclude Include="User.h" />
