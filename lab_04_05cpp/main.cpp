@@ -24,18 +24,28 @@ int main() {
 
     // using of + operator overloading
     // and returning value of pointer type 
+    // Перегрузка оператора +
+    // и возврат значения из метода через указатель 
+
     CardList ptr = *clist + *b;
 
     // using of ++ operator overloading
-    // postfix form
     // and returning value of reference type 
+    // Перегрузка оператора ++
+    // и возврат значения из метода через ссылку
+
+    // postfix form
+    // Постфиксная форма
     Card& newCard1 = (*clist)++;
     newCard1.modify_card(std::string("New Question 1325"), std::string("New Value 1325"));
+    
     // prefix form
+    // Префиксная форма
     Card& newCard2 = ++(*clist);
     newCard2.modify_card("New Question 1326", "New Value 1326");
 
     // using of friendly function
+    // Использование дружественной функции
     std::cout << "Total cards created: " << cardsCounter() << std::endl;
 
 
@@ -47,6 +57,7 @@ int main() {
     col->print_collection();
 
     // exceptions use
+    // Перехват исключений 
     try {
         col->addShared(u);
     }
@@ -56,6 +67,7 @@ int main() {
     }
 
     // working with 1D arrays
+    // Работа с одномерным массивом
     std::vector<Card*> array1D;
     array1D.reserve(10);
     for (int i = 0; i < 10; i++) {
@@ -69,8 +81,10 @@ int main() {
     }
 
     // working with 2D arrays
+    // Работа с двумерным массивом
     std::vector<std::vector<Card*>> array2D;
     // add space for 2 rows
+    // Добавление места для двух строк
     array2D.reserve(2);
     for (int i = 0; i < 2; i++) {
         std::vector<Card*> array1D;

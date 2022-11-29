@@ -9,7 +9,7 @@ User::User(const char* name, int id)
 
 void User::print_user()
 {
-    std::cout << "»нформаци¤ о пользователе:\n";
+    std::cout << "Информация о пользователе:\n";
     std::cout << id << ", " << name << std::endl;
 }
 

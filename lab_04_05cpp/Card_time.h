@@ -11,7 +11,7 @@ struct Card_time {
 };
 
 Card_time* create_card_time(unsigned int day, unsigned int month, unsigned int year,
-	unsigned int hour, unsigned int minute, unsigned int second);  // нужны ли эти параметры при автоматическом создании?
+	unsigned int hour, unsigned int minute, unsigned int second);
 void print_card_time(Card_time* card_time);
 void modify_card_time(Card_time* card_time, unsigned int day, unsigned int month, unsigned int year,
 	unsigned int hour, unsigned int minute);

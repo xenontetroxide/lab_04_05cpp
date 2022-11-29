@@ -76,4 +76,5 @@ int Card::getNewId() {
 }
 
 // initialize the default static member's value
+// Инициализация значения по умолчанию для статического поля
 int Card::max_card_id = 0;
