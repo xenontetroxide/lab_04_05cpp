@@ -16,7 +16,6 @@ Card::Card(const std::string& question, const std::string& answer, int box, int 
     this->answer.assign(answer);
     this->box = box;
     this->id = getNewId();
-    max_card_id++;
 }
 
 void Card::read_card()
