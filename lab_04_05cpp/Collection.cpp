@@ -30,7 +30,6 @@ void Collection::addShared(User* other)
         shared_with = other;
     }
     else
-        // use of exception firing
-        // Инициализация исключения
+        // Выбрасывание исключения
         throw std::exception("Can't share collection with it's author\n");
 }

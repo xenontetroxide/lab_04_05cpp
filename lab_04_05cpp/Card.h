@@ -25,7 +25,6 @@ public:
 	void setId(int newId = 0);
 
 	static int getNewId();
-	//static int 
 	friend int cardsCounter();
 };
 

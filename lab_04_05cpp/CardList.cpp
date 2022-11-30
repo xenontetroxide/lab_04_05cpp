@@ -71,7 +71,7 @@ CardList::~CardList()
     }
 }
 
-Card& CardList::operator++(int)
+Card& CardList::operator++(int) 
 {
     Card* obj = new Card("", "", 0);
     add_card(obj);

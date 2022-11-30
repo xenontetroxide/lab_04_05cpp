@@ -15,9 +15,7 @@ private:
 public:
 	Collection(CardList* cards, User* author, Theme* theme, User* shared_with, bool archived);
 	void print_collection();
-	void modify_collection(CardList* cards, User* author, Theme* theme, bool archived);
-	~Collection();
-
 	void addShared(User* other);
+	~Collection();
 };
 

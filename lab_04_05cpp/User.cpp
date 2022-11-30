@@ -18,10 +18,6 @@ void User::modify_user(const char* name)
     strcpy_s(this->name, name);
 }
 
-void User::delete_user(User* user)
+User::~User()
 {
-    if (user != nullptr) {
-        free(user);
-        user = nullptr;
-    }
 }

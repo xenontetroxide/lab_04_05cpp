@@ -53,7 +53,6 @@ void Card::modify_card(const std::string& question, const std::string& answer)
 
 Card::~Card()
 {
-    //free(card);
 }
 
 int Card::getId()
@@ -74,6 +73,5 @@ int Card::getNewId() {
     return Card::max_card_id;
 }
 
-// initialize the default static member's value
-// »нициализаци€ значени€ по умолчанию дл€ статического пол€
+// —оздание статического пол€
 int Card::max_card_id = 0;
