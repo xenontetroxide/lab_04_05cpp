@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="NameAndType">
+  <Class Name="Card">
+    <Position X="0.5" Y="0.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AgBAAAAgAAAAAAIAACBIJgAAAAwAAAAAAAAAAAAAAgI=</HashCode>
+      <FileName>Card.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="User">
+    <Position X="8.5" Y="5.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAAAAQBAAAAAAAAAAAEABAAAAAAAAAAAgA=</HashCode>
+      <FileName>User.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CardList">
+    <Position X="4" Y="2.5" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQAAAAAIgQAAAAIABIAAAAAAAAABgAAIAAAA=</HashCode>
+      <FileName>CardList.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="card" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Collection">
+    <Position X="4.75" Y="6.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAAABAAQAAAAAgAAIAAAAAEACAAAAAAAAAAAIA=</HashCode>
+      <FileName>Collection.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="author" />
+      <Field Name="cards" />
+      <Field Name="shared_with" />
+      <Field Name="theme" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Theme">
+    <Position X="1.5" Y="5.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAQAAAAAAAAAAAEAEAAAAEAABAAAgA=</HashCode>
+      <FileName>Theme.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

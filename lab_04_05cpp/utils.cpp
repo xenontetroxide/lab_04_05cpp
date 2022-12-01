@@ -19,7 +19,7 @@ std::string string_format(const std::string& format, Args ... args)
 	auto size = static_cast<size_t>(size_s);
 	std::unique_ptr<char[]> buf(new char[size]);
 	std::snprintf(buf.get(), size, format.c_str(), args ...);
-	return std::string(buf.get(), buf.get() + size - 1); // Не включаем '\0'
+	return std::string(buf.get(), buf.get() + size - 1); // Не включаем '\0' в строку
 }
 
 std::string format(const char* fmt, ...)
